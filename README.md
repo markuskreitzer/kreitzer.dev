@@ -49,6 +49,8 @@ A modern, responsive portfolio and blog website built with Next.js 15, React 19,
 
 ## 🚀 Getting Started
 
+Requires Node.js 20.19.0 or later and npm 8 or later.
+
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
